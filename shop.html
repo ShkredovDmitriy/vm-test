@@ -12,7 +12,7 @@
       content="Блокноты, планировщики и инструменты VMERU для ежедневной работы с собой."
     />
     
-    <link rel="stylesheet" href="./assets/main-Dalvr-wd.css">
+    <link rel="stylesheet" href="./assets/main-Bf4aXAPd.css">
   </head>
   <body class="page-shop">
     <main class="main">
@@ -30,7 +30,7 @@
       </div>
       <div class="main-header__nav-item"><a href="./shop.html" aria-haspopup="true">МАГАЗИН</a>
         <button class="main-header__submenu-toggle" type="button" aria-label="Развернуть раздел Магазин" aria-expanded="false"></button>
-        <div class="main-header__dropdown"><a href="./shop.html">БЛОКНОТ</a><a href="./shop.html">КНИГИ</a><a href="./shop.html">ПРОГРАММЫ</a><a href="./shop.html">ГАЙДЫ</a></div>
+        <div class="main-header__dropdown"><a href="./shop.html?category=books">КНИГИ</a><a href="./shop.html?category=menu">МЕНЮ</a><a href="./shop.html?category=guides">ГАЙДЫ</a></div>
       </div>
       <div class="main-header__nav-item"><a href="./services.html" aria-haspopup="true">УСЛУГИ</a>
         <button class="main-header__submenu-toggle" type="button" aria-label="Развернуть раздел Услуги" aria-expanded="false"></button>
@@ -39,7 +39,7 @@
       <div class="main-header__mobile-support">
         <p>ПОДДЕРЖКА</p><a href="./club.html">СООБЩЕСТВО</a><a href="./faq.html">FAQ</a><a href="./contacts.html">КОНТАКТЫ</a><a href="#">ОПЛАТА И ДОСТАВКА</a><a href="#">СОТРУДНИЧЕСТВО</a><a href="./cart.html">КОРЗИНА</a>
       </div>
-      <div class="main-header__mobile-socials"><a class="main-header__social-label" href="#"><span>МЫ В СОЦСЕТЯХ</span><span class="main-header__social-arrow">→</span></a><a href="#" aria-label="Instagram"><img src="./images/footer-instagram-icon.svg" alt=""/></a><a href="#" aria-label="Telegram"><img src="./images/footer-telegram-icon.svg" alt=""/></a></div>
+      <div class="main-header__mobile-socials"><a class="main-header__social-label splitter-button splitter-button--black splitter-button--hover" href="#"><span class="splitter-button__text">МЫ В СОЦСЕТЯХ</span><span class="splitter-button__arrow" aria-hidden="true"><img src="./images/arrow-to-right-white.svg" alt=""/></span></a><a href="#" aria-label="Instagram"><img src="./images/footer-instagram-icon.svg" alt=""/></a><a href="#" aria-label="Telegram"><img src="./images/footer-telegram-icon.svg" alt=""/></a></div>
     </nav>
     <div class="main-header__actions">
       <button class="main-header__cart-trigger" type="button" aria-label="Корзина" aria-expanded="false" aria-controls="header-cart"><img src="./images/header-bag.svg" alt=""/></button><a href="./account.html" aria-label="Личный кабинет"><img src="./images/header-account.svg" alt=""/></a>
@@ -67,14 +67,14 @@
       
 <section class="shop" aria-labelledby="shop-title">
   <div class="shop__intro shop__intro--green">
+    <h1 class="title-h1" id="shop-title">МАГАЗИН</h1>
     <nav class="shop__categories" aria-label="Категории товаров">
       <button class="is-active" type="button" data-shop-category="all" aria-pressed="true">ВСЕ ПРОДУКТЫ</button>
-      <button type="button" data-shop-category="new" aria-pressed="false">ТЕГИ</button>
-      <button type="button" data-shop-category="covers" aria-pressed="false">МЕНЮ</button>
-      <button type="button" data-shop-category="base" aria-pressed="false">ГАЙДЫ</button>
-      <button type="button" data-shop-category="personal" aria-pressed="false">ПЕРСОНАЛИЗИРУЙ</button>
-      <button type="button" data-shop-category="accessories" aria-pressed="false">АКСЕССУАРЫ</button>
-      <button type="button" data-shop-category="sets" aria-pressed="false">ГОТОВЫЕ ПРОДУКТЫ</button>
+      <button type="button" data-shop-category="books" aria-pressed="false">КНИГИ</button>
+      <button type="button" data-shop-category="menu" aria-pressed="false">МЕНЮ</button>
+      <button type="button" data-shop-category="guides" aria-pressed="false">ГАЙДЫ</button>
+      <button type="button" data-shop-category="accessories" aria-pressed="false">СОПУТСТВУЮЩИЕ ТОВАРЫ</button>
+      <button type="button" data-shop-category="favorites" aria-pressed="false">ИЗБРАННОЕ</button>
     </nav>
   </div>
   <div class="shop__toolbar">
@@ -82,14 +82,13 @@
       <button class="shop__menu-trigger" type="button" aria-expanded="false" aria-controls="shop-filter-menu">ФИЛЬТР <span class="shop__filter-icon" aria-hidden="true"></span></button>
       <div class="shop__menu" id="shop-filter-menu" hidden="hidden">
         <button type="button" data-shop-filter="all" aria-pressed="true">ВСЕ ПРОДУКТЫ</button>
-        <button type="button" data-shop-filter="new" aria-pressed="false">НОВИНКИ</button>
-        <button type="button" data-shop-filter="covers" aria-pressed="false">ОБЛОЖКИ</button>
-        <button type="button" data-shop-filter="base" aria-pressed="false">ОСНОВА</button>
-        <button type="button" data-shop-filter="personal" aria-pressed="false">ПЕРСОНАЛИЗИРУЙ</button>
-        <button type="button" data-shop-filter="accessories" aria-pressed="false">АКСЕССУАРЫ</button>
-        <button type="button" data-shop-filter="sets" aria-pressed="false">ГОТОВЫЕ ПОДБОРКИ</button>
+        <button type="button" data-shop-filter="books" aria-pressed="false">КНИГИ</button>
+        <button type="button" data-shop-filter="menu" aria-pressed="false">МЕНЮ</button>
+        <button type="button" data-shop-filter="guides" aria-pressed="false">ГАЙДЫ</button>
+        <button type="button" data-shop-filter="accessories" aria-pressed="false">СОПУТСТВУЮЩИЕ ТОВАРЫ</button>
+        <button type="button" data-shop-filter="favorites" aria-pressed="false">ИЗБРАННОЕ</button>
       </div>
-    </div><span class="shop__toolbar-count">12 продуктов</span>
+    </div><span class="shop__toolbar-count">21 продукт</span>
     <div class="shop__menu-wrap shop__menu-wrap--sort">
       <button class="shop__menu-trigger" type="button" aria-expanded="false" aria-controls="shop-sort-menu">СОРТИРОВАТЬ ПО</button>
       <div class="shop__menu" id="shop-sort-menu" hidden="hidden">
@@ -99,8 +98,116 @@
     </div>
   </div>
   <div class="shop__section">
-    <h2 class="shop__heading title-h2">ВСЕ ТОВАРЫ <span class="shop__count">(12 продуктов)</span></h2>
+    <h2 class="shop__heading title-h2">ВСЕ ТОВАРЫ <span class="shop__count">(21 продукт)</span></h2>
     <div class="shop__grid">
+        <article class="shop-product" data-shop-category="books" data-shop-id="demo-book-1" data-shop-order="21" data-shop-popularity="95" data-shop-new="false">
+          <div class="shop-product__visual"><img class="shop-product__image" src="./images/shop-poster-01.jpg" alt="КНИГА «ОСНОВЫ БАЛАНСА»" loading="lazy"/>
+            <button class="shop-product__add" type="button" aria-label="Добавить КНИГА «ОСНОВЫ БАЛАНСА» в корзину" title="Добавить в корзину"><img src="./images/constructor-plus.svg" alt=""/></button>
+          </div>
+          <div class="shop-product__details">
+            <h3>КНИГА «ОСНОВЫ БАЛАНСА»
+            </h3>
+            <button class="shop-product__bookmark" type="button" aria-label="Сохранить КНИГА «ОСНОВЫ БАЛАНСА»" aria-pressed="false" title="Сохранить"><img class="shop-product__bookmark-empty" src="./images/constructor-bookmark.svg" alt=""/><img class="shop-product__bookmark-filled" src="./images/constructor-bookmark-filled.svg" alt=""/></button>
+            <p>A5</p>
+            <p>Доступны 3 цвета</p><strong>10 $</strong>
+          </div>
+        </article>
+        <article class="shop-product" data-shop-category="books" data-shop-id="demo-book-2" data-shop-order="20" data-shop-popularity="92" data-shop-new="false">
+          <div class="shop-product__visual"><img class="shop-product__image" src="./images/shop-poster-02.jpg" alt="КНИГА «В СВОЕМ РИТМЕ»" loading="lazy"/>
+            <button class="shop-product__add" type="button" aria-label="Добавить КНИГА «В СВОЕМ РИТМЕ» в корзину" title="Добавить в корзину"><img src="./images/constructor-plus.svg" alt=""/></button>
+          </div>
+          <div class="shop-product__details">
+            <h3>КНИГА «В СВОЕМ РИТМЕ»
+            </h3>
+            <button class="shop-product__bookmark" type="button" aria-label="Сохранить КНИГА «В СВОЕМ РИТМЕ»" aria-pressed="false" title="Сохранить"><img class="shop-product__bookmark-empty" src="./images/constructor-bookmark.svg" alt=""/><img class="shop-product__bookmark-filled" src="./images/constructor-bookmark-filled.svg" alt=""/></button>
+            <p>A5</p>
+            <p>Доступны 3 цвета</p><strong>10 $</strong>
+          </div>
+        </article>
+        <article class="shop-product" data-shop-category="books" data-shop-id="demo-book-3" data-shop-order="19" data-shop-popularity="89" data-shop-new="false">
+          <div class="shop-product__visual"><img class="shop-product__image" src="./images/shop-poster-03.jpg" alt="КНИГА «ЗАБОТА О СЕБЕ»" loading="lazy"/>
+            <button class="shop-product__add" type="button" aria-label="Добавить КНИГА «ЗАБОТА О СЕБЕ» в корзину" title="Добавить в корзину"><img src="./images/constructor-plus.svg" alt=""/></button>
+          </div>
+          <div class="shop-product__details">
+            <h3>КНИГА «ЗАБОТА О СЕБЕ»
+            </h3>
+            <button class="shop-product__bookmark" type="button" aria-label="Сохранить КНИГА «ЗАБОТА О СЕБЕ»" aria-pressed="false" title="Сохранить"><img class="shop-product__bookmark-empty" src="./images/constructor-bookmark.svg" alt=""/><img class="shop-product__bookmark-filled" src="./images/constructor-bookmark-filled.svg" alt=""/></button>
+            <p>A5</p>
+            <p>Доступны 3 цвета</p><strong>10 $</strong>
+          </div>
+        </article>
+        <article class="shop-product" data-shop-category="menu" data-shop-id="demo-menu-1" data-shop-order="18" data-shop-popularity="86" data-shop-new="false">
+          <div class="shop-product__visual"><img class="shop-product__image" src="./images/articles-poster-01.jpg" alt="МЕНЮ НА НЕДЕЛЮ" loading="lazy"/>
+            <button class="shop-product__add" type="button" aria-label="Добавить МЕНЮ НА НЕДЕЛЮ в корзину" title="Добавить в корзину"><img src="./images/constructor-plus.svg" alt=""/></button>
+          </div>
+          <div class="shop-product__details">
+            <h3>МЕНЮ НА НЕДЕЛЮ
+            </h3>
+            <button class="shop-product__bookmark" type="button" aria-label="Сохранить МЕНЮ НА НЕДЕЛЮ" aria-pressed="false" title="Сохранить"><img class="shop-product__bookmark-empty" src="./images/constructor-bookmark.svg" alt=""/><img class="shop-product__bookmark-filled" src="./images/constructor-bookmark-filled.svg" alt=""/></button>
+            <p>A5</p>
+            <p>Доступны 3 цвета</p><strong>10 $</strong>
+          </div>
+        </article>
+        <article class="shop-product" data-shop-category="menu" data-shop-id="demo-menu-2" data-shop-order="17" data-shop-popularity="83" data-shop-new="false">
+          <div class="shop-product__visual"><img class="shop-product__image" src="./images/articles-poster-02.jpg" alt="МЕНЮ ЗАВТРАКОВ" loading="lazy"/>
+            <button class="shop-product__add" type="button" aria-label="Добавить МЕНЮ ЗАВТРАКОВ в корзину" title="Добавить в корзину"><img src="./images/constructor-plus.svg" alt=""/></button>
+          </div>
+          <div class="shop-product__details">
+            <h3>МЕНЮ ЗАВТРАКОВ
+            </h3>
+            <button class="shop-product__bookmark" type="button" aria-label="Сохранить МЕНЮ ЗАВТРАКОВ" aria-pressed="false" title="Сохранить"><img class="shop-product__bookmark-empty" src="./images/constructor-bookmark.svg" alt=""/><img class="shop-product__bookmark-filled" src="./images/constructor-bookmark-filled.svg" alt=""/></button>
+            <p>A5</p>
+            <p>Доступны 3 цвета</p><strong>10 $</strong>
+          </div>
+        </article>
+        <article class="shop-product" data-shop-category="menu" data-shop-id="demo-menu-3" data-shop-order="16" data-shop-popularity="80" data-shop-new="false">
+          <div class="shop-product__visual"><img class="shop-product__image" src="./images/articles-poster-03.jpg" alt="МЕНЮ ДЛЯ ВСЕЙ СЕМЬИ" loading="lazy"/>
+            <button class="shop-product__add" type="button" aria-label="Добавить МЕНЮ ДЛЯ ВСЕЙ СЕМЬИ в корзину" title="Добавить в корзину"><img src="./images/constructor-plus.svg" alt=""/></button>
+          </div>
+          <div class="shop-product__details">
+            <h3>МЕНЮ ДЛЯ ВСЕЙ СЕМЬИ
+            </h3>
+            <button class="shop-product__bookmark" type="button" aria-label="Сохранить МЕНЮ ДЛЯ ВСЕЙ СЕМЬИ" aria-pressed="false" title="Сохранить"><img class="shop-product__bookmark-empty" src="./images/constructor-bookmark.svg" alt=""/><img class="shop-product__bookmark-filled" src="./images/constructor-bookmark-filled.svg" alt=""/></button>
+            <p>A5</p>
+            <p>Доступны 3 цвета</p><strong>10 $</strong>
+          </div>
+        </article>
+        <article class="shop-product" data-shop-category="guides" data-shop-id="demo-guide-1" data-shop-order="15" data-shop-popularity="77" data-shop-new="false">
+          <div class="shop-product__visual"><img class="shop-product__image" src="./images/shop-poster-02.jpg" alt="ГАЙД «РИТМ И ВОССТАНОВЛЕНИЕ»" loading="lazy"/>
+            <button class="shop-product__add" type="button" aria-label="Добавить ГАЙД «РИТМ И ВОССТАНОВЛЕНИЕ» в корзину" title="Добавить в корзину"><img src="./images/constructor-plus.svg" alt=""/></button>
+          </div>
+          <div class="shop-product__details">
+            <h3>ГАЙД «РИТМ И ВОССТАНОВЛЕНИЕ»
+            </h3>
+            <button class="shop-product__bookmark" type="button" aria-label="Сохранить ГАЙД «РИТМ И ВОССТАНОВЛЕНИЕ»" aria-pressed="false" title="Сохранить"><img class="shop-product__bookmark-empty" src="./images/constructor-bookmark.svg" alt=""/><img class="shop-product__bookmark-filled" src="./images/constructor-bookmark-filled.svg" alt=""/></button>
+            <p>A5</p>
+            <p>Доступны 3 цвета</p><strong>10 $</strong>
+          </div>
+        </article>
+        <article class="shop-product" data-shop-category="guides" data-shop-id="demo-guide-2" data-shop-order="14" data-shop-popularity="74" data-shop-new="false">
+          <div class="shop-product__visual"><img class="shop-product__image" src="./images/shop-poster-03.jpg" alt="ГАЙД «ОСНОВЫ ПИТАНИЯ»" loading="lazy"/>
+            <button class="shop-product__add" type="button" aria-label="Добавить ГАЙД «ОСНОВЫ ПИТАНИЯ» в корзину" title="Добавить в корзину"><img src="./images/constructor-plus.svg" alt=""/></button>
+          </div>
+          <div class="shop-product__details">
+            <h3>ГАЙД «ОСНОВЫ ПИТАНИЯ»
+            </h3>
+            <button class="shop-product__bookmark" type="button" aria-label="Сохранить ГАЙД «ОСНОВЫ ПИТАНИЯ»" aria-pressed="false" title="Сохранить"><img class="shop-product__bookmark-empty" src="./images/constructor-bookmark.svg" alt=""/><img class="shop-product__bookmark-filled" src="./images/constructor-bookmark-filled.svg" alt=""/></button>
+            <p>A5</p>
+            <p>Доступны 3 цвета</p><strong>10 $</strong>
+          </div>
+        </article>
+        <article class="shop-product" data-shop-category="guides" data-shop-id="demo-guide-3" data-shop-order="13" data-shop-popularity="71" data-shop-new="false">
+          <div class="shop-product__visual"><img class="shop-product__image" src="./images/shop-poster-01.jpg" alt="ГАЙД «ПРИВЫЧКИ НА КАЖДЫЙ ДЕНЬ»" loading="lazy"/>
+            <button class="shop-product__add" type="button" aria-label="Добавить ГАЙД «ПРИВЫЧКИ НА КАЖДЫЙ ДЕНЬ» в корзину" title="Добавить в корзину"><img src="./images/constructor-plus.svg" alt=""/></button>
+          </div>
+          <div class="shop-product__details">
+            <h3>ГАЙД «ПРИВЫЧКИ НА КАЖДЫЙ ДЕНЬ»
+            </h3>
+            <button class="shop-product__bookmark" type="button" aria-label="Сохранить ГАЙД «ПРИВЫЧКИ НА КАЖДЫЙ ДЕНЬ»" aria-pressed="false" title="Сохранить"><img class="shop-product__bookmark-empty" src="./images/constructor-bookmark.svg" alt=""/><img class="shop-product__bookmark-filled" src="./images/constructor-bookmark-filled.svg" alt=""/></button>
+            <p>A5</p>
+            <p>Доступны 3 цвета</p><strong>10 $</strong>
+          </div>
+        </article>
         <article class="shop-product" data-shop-category="accessories" data-shop-id="stickers" data-shop-order="12" data-shop-popularity="75" data-shop-new="false">
           <div class="shop-product__visual"><a class="shop-product__image-link" href="./product.html" aria-label="Подробнее о товаре НАКЛЕЙКИ VMERU ЦИТАТЫ"><img class="shop-product__image" src="./images/shop-poster-01.jpg" alt="НАКЛЕЙКИ VMERU ЦИТАТЫ" loading="lazy"/></a>
             <button class="shop-product__add" type="button" aria-label="Добавить НАКЛЕЙКИ VMERU ЦИТАТЫ в корзину" title="Добавить в корзину"><img src="./images/constructor-plus.svg" alt=""/></button>
@@ -330,6 +437,6 @@
   </div>
 </footer>
     </main>
-    <script defer src="./assets/main-CnE5eRTd.js"></script>
+    <script defer src="./assets/main-B05Rsavg.js"></script>
   </body>
 </html>
