@@ -20,7 +20,7 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     
-    <link rel="stylesheet" href="./assets/main-1nbkS4Dn.css">
+    <link rel="stylesheet" href="./assets/main-DhFF5Ye9.css">
   </head>
   <body>
     <main class="main">
@@ -88,7 +88,8 @@
   </div>
   <div class="hero__content">
     <h1 class="hero__title title-h1" id="hero-title">Твой способ заботиться о себе</h1>
-    <p class="hero__description">VMERU - система знаний и практических инструментов, которая легко встраивается в ритм жизни.</p><a class="hero__consultation splitter-button splitter-button--white splitter-button--hover" href="#consultation"><span class="splitter-button__text">ПРОЙТИ КОНСУЛЬТАЦИЮ</span><span class="splitter-button__arrow"><img src="./images/arrow-to-right-black.svg" alt=""/></span></a>
+    <p class="hero__description">VMERU - система знаний и практических инструментов, которая легко встраивается в ритм жизни.</p>
+    <button class="hero__consultation splitter-button splitter-button--white splitter-button--hover" type="button" data-request-modal-open="data-request-modal-open"><span class="splitter-button__text">ПРОЙТИ КОНСУЛЬТАЦИЮ</span><span class="splitter-button__arrow"><img src="./images/arrow-to-right-black.svg" alt=""/></span></button>
   </div>
   <div class="hero__proof">
     <div class="hero__stars" aria-label="5 из 5 звёзд"><img src="./images/hero-star.svg" alt=""/><img src="./images/hero-star.svg" alt=""/><img src="./images/hero-star.svg" alt=""/><img src="./images/hero-star.svg" alt=""/><img src="./images/hero-star.svg" alt=""/>
@@ -436,8 +437,59 @@
     <div class="footer__bottom"><span>© 2026 VMERU. Все права защищены.</span><span>Информация на сайте не является медицинской рекомендацией.</span><a href="#">Политика конфиденциальности</a></div>
   </div>
 </footer>
+      
+<dialog class="services-request" aria-labelledby="services-request-title">
+  <button class="services-request__close" type="button" aria-label="Закрыть форму заявки">×</button>
+  <div class="services-request__paper">
+    <div class="services-request__holes" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <h2 id="services-request-title">СЕССИЯ<br>ЗНАКОМСТВО</h2>
+    <form class="services-request__form">
+      <label class="visually-hidden" for="request-email">Email</label>
+      <input class="services-request__field" id="request-email" type="email" name="email" placeholder="Email*" autocomplete="email" required="required"/>
+      <label class="visually-hidden" for="request-phone">Телефон</label>
+      <input class="services-request__field services-request__field--short" id="request-phone" type="tel" name="phone" placeholder="Телефон*" autocomplete="tel" required="required"/>
+      <label class="visually-hidden" for="request-name">ФИО</label>
+      <input class="services-request__field" id="request-name" type="text" name="name" placeholder="ФИО*" autocomplete="name" required="required"/>
+      <div class="services-request__select services-request__select--contact" data-request-select="data-request-select">
+        <input type="hidden" name="contact" value=""/>
+        <button class="services-request__select-trigger" id="request-contact" type="button" role="combobox" aria-label="Способ связи" aria-haspopup="listbox" aria-expanded="false" aria-controls="request-contact-options" aria-required="true"><span class="services-request__select-label">Способ связи*</span><span class="services-request__select-chevron" aria-hidden="true"></span></button>
+        <div class="services-request__select-options" id="request-contact-options" role="listbox" aria-label="Способ связи" hidden="hidden">
+          <button type="button" role="option" data-value="phone" aria-selected="false">Телефон</button>
+          <button type="button" role="option" data-value="telegram" aria-selected="false">Telegram</button>
+          <button type="button" role="option" data-value="email" aria-selected="false">Email</button>
+        </div>
+      </div>
+      <label class="visually-hidden" for="request-question">Краткое описание вопроса</label>
+      <textarea class="services-request__field services-request__field--message" id="request-question" name="question" placeholder="Краткое описание вопроса:"></textarea>
+      <div class="services-request__schedule"><span>Желаемая дата и время:</span>
+        <label class="visually-hidden" for="request-date">Дата встречи</label>
+        <input id="request-date" type="date" name="date"/>
+        <label class="visually-hidden" for="request-time">Время встречи</label>
+        <input id="request-time" type="time" name="time"/>
+        <div class="services-request__select services-request__select--timezone" data-request-select="data-request-select">
+          <input type="hidden" name="timezone" value="GMT"/>
+          <button class="services-request__select-trigger" id="request-timezone" type="button" role="combobox" aria-label="Часовой пояс" aria-haspopup="listbox" aria-expanded="false" aria-controls="request-timezone-options"><span class="services-request__select-label">GMT</span><span class="services-request__select-chevron" aria-hidden="true"></span></button>
+          <div class="services-request__select-options" id="request-timezone-options" role="listbox" aria-label="Часовой пояс" hidden="hidden">
+            <button type="button" role="option" data-value="GMT" aria-selected="true">GMT</button>
+            <button type="button" role="option" data-value="GMT+1" aria-selected="false">GMT+1</button>
+            <button type="button" role="option" data-value="GMT+2" aria-selected="false">GMT+2</button>
+            <button type="button" role="option" data-value="GMT+3" aria-selected="false">GMT+3</button>
+            <button type="button" role="option" data-value="GMT+4" aria-selected="false">GMT+4</button>
+            <button type="button" role="option" data-value="GMT+5" aria-selected="false">GMT+5</button>
+          </div>
+        </div>
+      </div>
+      <label class="services-request__consent">
+        <input type="checkbox" name="consent" required="required"/><span>Я принимаю Условия использования и<br>Политику конфиденциальности Vmeru.</span>
+      </label>
+      <button class="services-request__submit splitter-button splitter-button--green splitter-button--hover" type="submit"><span class="splitter-button__text">ОСТАВИТЬ ЗАЯВКУ</span><span class="splitter-button__arrow" aria-hidden="true"><img src="./images/arrow-to-right-white.svg" alt=""/></span></button>
+      <p class="services-request__status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</dialog>
     </main>
 
-    <script defer src="./assets/main-COLysA8m.js"></script>
+    <script defer src="./assets/main-29mrVlfd.js"></script>
   </body>
 </html>
